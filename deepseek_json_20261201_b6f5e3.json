@@ -1,0 +1,14 @@
+{
+  "name": "樱花动漫 yhdm58",
+  "version": "1.0",
+  "baseURL": "https://www.yhdm58.cc",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchURL": "https://www.yhdm58.cc/api.php/provide/vod/?ac=detail&wd=@keyword",
+  "searchList": "$.list[*]",
+  "searchName": "$.vod_name",
+  "sourcePath": "$.vod_id",
+  "chapterURL": "https://www.yhdm58.cc/api.php/provide/vod/?ac=detail&ids=@source",
+  "chapterRoads": "$.list[*].vod_play_url",
+  "chapterResult": ""
+}
